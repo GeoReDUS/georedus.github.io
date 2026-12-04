@@ -1,0 +1,25 @@
+{
+  "indicator_id": "pct_internet",
+  "variable_id": "pct_internet",
+  "docKey": "pct_internet",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Domicílios",
+  "indicator_label": "Domicílios com acesso à internet",
+  "variant_label": "Com acesso à internet",
+  "measure_unit": "% dos domicílios particulares permanentes ocupados",
+  "doc": {
+    "id": "pct_internet",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{D0330}_i = 1)}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de domicílios particulares permanentes ocupados (`D0130 = 01`) com acesso à internet (`D0330 = 1`), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Teresina (PI), 90,0% dos domicílios particulares permanentes ocupados têm acesso à internet em 2022.",
+    "pagina": {
+      "id": "cn22_amo01_domicilios",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo01_domicilios.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo01_domicilios.html",
+      "titulo": "Domicílios | amo01",
+      "definicoes": "-   **Universo:** domicílios particulares permanentes ocupados (`D0130 = 01`).\n-   **Adensamento:** `D0240`, moradores por dormitório, em quatro faixas (1; mais de 1 até 2; mais de 2 até 3; mais de 3).\n-   **Paredes de alvenaria:** alvenaria ou taipa com revestimento e alvenaria sem revestimento (`D0210` 1 ou 2).\n-   **Água por rede geral:** rede geral como forma principal de abastecimento (`D0260 = 1`). `D0290` (acesso à rede) só é perguntada quando a forma principal é outra e não serve para este indicador."
+    }
+  },
+  "variants": []
+}

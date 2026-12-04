@@ -1,0 +1,25 @@
+{
+  "indicator_id": "pct_fecund_recente",
+  "variable_id": "pct_fecund_recente",
+  "docKey": "pct_fecund_recente",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Famílias e fecundidade",
+  "indicator_label": "Teve filho nos últimos 12 meses",
+  "variant_label": "Teve filho nos últimos 12 meses",
+  "measure_unit": "% das mulheres de 12 anos ou mais",
+  "doc": {
+    "id": "pct_fecund_recente",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P0400}_i = 1)}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de mulheres de 12 anos ou mais que tiveram filho nascido vivo nos 12 meses anteriores ao Censo (`P0400 = 1`), entre as que têm a pergunta respondida, por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Boa Vista (RR), 6,8% das mulheres de 12 anos ou mais tiveram filho nascido vivo nos 12 meses anteriores ao Censo 2022.",
+    "pagina": {
+      "id": "cn22_amo04_fecundidade",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo04_fecundidade.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo04_fecundidade.html",
+      "titulo": "Fecundidade | amo04",
+      "definicoes": "-   **Universo:** mulheres de 12 anos ou mais (`P0150 = 2` com `P0340` respondida; a faixa `P0180` 03 vai de 10 a 14 anos e não separa os 12).\n-   **Filhos tidos nascidos vivos:** `P0340`.\n-   **Fecundidade recente:** teve filho nascido vivo no período de referência de 12 meses (`P0400 = 1`)."
+    }
+  },
+  "variants": []
+}

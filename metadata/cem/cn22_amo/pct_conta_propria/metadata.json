@@ -1,0 +1,25 @@
+{
+  "indicator_id": "pct_conta_propria",
+  "variable_id": "pct_conta_propria",
+  "docKey": "pct_conta_propria",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Trabalho",
+  "indicator_label": "Por conta própria",
+  "variant_label": "Por conta própria",
+  "measure_unit": "% dos ocupados com posição na ocupação informada",
+  "doc": {
+    "id": "pct_conta_propria",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P0990}_i = 08)}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de ocupados de 14 anos ou mais (`P0950 = 1`) que trabalham por conta própria, sem empregados, no trabalho principal (`P0990 = 08`), entre os que têm a posição na ocupação informada, por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Belém (PA), 30,4% dos ocupados trabalham por conta própria em 2022.",
+    "pagina": {
+      "id": "cn22_amo09_trabalho",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo09_trabalho.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo09_trabalho.html",
+      "titulo": "Trabalho | amo09",
+      "definicoes": "-   **Universo:** pessoas de 14 anos ou mais (`P0920 = 1`).\n-   **Taxa de ocupação:** ocupados sobre a força de trabalho (`P0950 = 1` sobre `P0930 = 1`).\n-   **Informalidade:** ocupados sem carteira de trabalho assinada no trabalho principal (`P1000 = 2`), entre os empregados."
+    }
+  },
+  "variants": []
+}

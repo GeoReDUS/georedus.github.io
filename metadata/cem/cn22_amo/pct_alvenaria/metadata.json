@@ -1,0 +1,25 @@
+{
+  "indicator_id": "pct_alvenaria",
+  "variable_id": "pct_alvenaria",
+  "docKey": "pct_alvenaria",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Domicílios",
+  "indicator_label": "Domicílios com paredes de alvenaria",
+  "variant_label": "Alvenaria ou taipa revestida",
+  "measure_unit": "% dos domicílios particulares permanentes ocupados",
+  "doc": {
+    "id": "pct_alvenaria",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{D0210}_i \\in \\{1, 2\\})}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de domicílios particulares permanentes ocupados (`D0130 = 01`) com paredes externas de alvenaria, com ou sem revestimento, ou de taipa com revestimento (`D0210` = 1 ou 2), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Porto Velho (RO), 88,6% dos domicílios particulares permanentes ocupados têm paredes de alvenaria ou de taipa revestida em 2022.",
+    "pagina": {
+      "id": "cn22_amo01_domicilios",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo01_domicilios.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo01_domicilios.html",
+      "titulo": "Domicílios | amo01",
+      "definicoes": "-   **Universo:** domicílios particulares permanentes ocupados (`D0130 = 01`).\n-   **Adensamento:** `D0240`, moradores por dormitório, em quatro faixas (1; mais de 1 até 2; mais de 2 até 3; mais de 3).\n-   **Paredes de alvenaria:** alvenaria ou taipa com revestimento e alvenaria sem revestimento (`D0210` 1 ou 2).\n-   **Água por rede geral:** rede geral como forma principal de abastecimento (`D0260 = 1`). `D0290` (acesso à rede) só é perguntada quando a forma principal é outra e não serve para este indicador."
+    }
+  },
+  "variants": []
+}

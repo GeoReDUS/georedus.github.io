@@ -1,0 +1,25 @@
+{
+  "indicator_id": "pct_sem_carteira",
+  "variable_id": "pct_sem_carteira",
+  "docKey": "pct_sem_carteira",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Trabalho",
+  "indicator_label": "Sem carteira assinada",
+  "variant_label": "Sem carteira assinada",
+  "measure_unit": "% dos ocupados com a pergunta respondida",
+  "doc": {
+    "id": "pct_sem_carteira",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P1000}_i = 2)}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de ocupados de 14 anos ou mais (`P0950 = 1`) sem carteira de trabalho assinada no trabalho principal (`P1000 = 2`), entre os que têm a pergunta respondida (`P1000` diferente de 9), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Macapá (AP), 43,5% dos ocupados com a pergunta respondida não têm carteira assinada em 2022.",
+    "pagina": {
+      "id": "cn22_amo09_trabalho",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo09_trabalho.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo09_trabalho.html",
+      "titulo": "Trabalho | amo09",
+      "definicoes": "-   **Universo:** pessoas de 14 anos ou mais (`P0920 = 1`).\n-   **Taxa de ocupação:** ocupados sobre a força de trabalho (`P0950 = 1` sobre `P0930 = 1`).\n-   **Informalidade:** ocupados sem carteira de trabalho assinada no trabalho principal (`P1000 = 2`), entre os empregados."
+    }
+  },
+  "variants": []
+}

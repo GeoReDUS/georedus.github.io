@@ -1,0 +1,25 @@
+{
+  "indicator_id": "pct_sem_registro",
+  "variable_id": "pct_sem_registro",
+  "docKey": "pct_sem_registro",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Características gerais",
+  "indicator_label": "Crianças sem registro de nascimento",
+  "variant_label": "Sem registro",
+  "measure_unit": "% das crianças de 0 a 5 anos",
+  "doc": {
+    "id": "pct_sem_registro",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P0270}_i = 3)}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de crianças de 0 a 5 anos sem registro de nascimento (`P0270 = 3`), entre as que têm a pergunta respondida (`P0270` diferente de 9), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Boa Vista (RR), 2,9% das crianças de 0 a 5 anos não têm registro de nascimento em 2022.",
+    "pagina": {
+      "id": "cn22_amo02_caracteristicas",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo02_caracteristicas.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo02_caracteristicas.html",
+      "titulo": "Características gerais | amo02",
+      "definicoes": "-   **Cor ou raça** (`P0210`): autodeclarada — branca, preta, amarela, parda ou indígena.\n-   **Pessoa com mais de 60 anos**: `P0180` nas categorias 13 a 17.\n-   **Pessoa indígena** (`P0220`) e **pessoa quilombola** (`P0260`): autodeclaração."
+    }
+  },
+  "variants": []
+}

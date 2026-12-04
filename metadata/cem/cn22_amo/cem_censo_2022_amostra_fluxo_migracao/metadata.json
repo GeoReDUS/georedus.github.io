@@ -1,0 +1,25 @@
+{
+  "indicator_id": "cem_censo_2022_amostra_fluxo_migracao",
+  "variable_id": "cem_censo_2022_amostra_fluxo_migracao",
+  "docKey": "fluxo_migracao",
+  "isFlow": true,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Migração",
+  "indicator_label": "Fluxos migratórios",
+  "variant_label": "Fluxos migratórios",
+  "measure_unit": "pessoas",
+  "doc": {
+    "id": "fluxo_migracao",
+    "formula": "F_{o,d} = \\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P0620}_i = o)\\,\\mathbf{1}(\\mathrm{P0080}_i = d)",
+    "descricao": "O indicador mostra quantas pessoas moravam no município de origem 5 anos antes do Censo (`P0620`) e moram hoje no município de destino (`P0080`), entre as que mudaram de município (`P0620` diferente de `P0080`). É estimado por área de ponderação de destino e somado por par de municípios, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "Em 2022, 23.424 pessoas que moravam em São Paulo (SP) 5 anos antes viviam em Guarulhos (SP).",
+    "pagina": {
+      "id": "cn22_amo07_migracao",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo07_migracao.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo07_migracao.html",
+      "titulo": "Migração | amo07",
+      "definicoes": "-   **Migrante de data fixa:** morava em UF diferente da atual 5 anos antes (`P0610` ≠ `P0020`, público) — ou em município diferente (`P0620` ≠ `P0080`, controlado).\n-   **Já residiu fora do município:** nasceu em outro município ou país (`P0480` = 2 ou 3) **ou** já morou em outro município ou país embora tenha nascido no atual (`P0530 = 1`) — migração ao longo da vida, não só nos últimos 5 anos. É o universo da Tabela 6.1; a soma nacional bate com a Tabela (89,8 milhões de pessoas).\n-   **Fluxos migratórios** (só com o controlado): do município de moradia 5 anos antes (`P0620`) para o município atual (`P0080`), só de quem mudou de município (`P0620` diferente de `P0080`). Ficam de fora os códigos `8888888` e `9999999`, que não identificam um município do Brasil. Na GeoReDUS, os fluxos são somados por par de municípios; cada município é um ponto no seu centro populacional, e os pontos se agrupam por UF e regiões do IBGE ao afastar o mapa."
+    }
+  },
+  "variants": []
+}

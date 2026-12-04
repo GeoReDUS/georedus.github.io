@@ -1,0 +1,25 @@
+{
+  "indicator_id": "pct_uniao",
+  "variable_id": "pct_uniao",
+  "docKey": "pct_uniao",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Famílias e fecundidade",
+  "indicator_label": "Pessoas que vivem em união",
+  "variant_label": "Pessoas que vivem em união",
+  "measure_unit": "% das pessoas de 10 anos ou mais",
+  "doc": {
+    "id": "pct_uniao",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P0280}_i = 1)}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de pessoas de 10 anos ou mais (`P0180` de 03 a 17) que vivem com cônjuge ou companheiro(a) (`P0280 = 1`), entre as que têm a pergunta respondida, por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Florianópolis (SC), 52,6% das pessoas de 10 anos ou mais vivem em união em 2022.",
+    "pagina": {
+      "id": "cn22_amo03_familia",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo03_familia.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo03_familia.html",
+      "titulo": "Família e nupcialidade | amo03",
+      "definicoes": "-   **Famílias únicas ou conviventes principais** (`F0150` = 01 ou 02): uma por domicílio (ou núcleo principal), usadas para a tipologia (`F0210`).\n-   **Casal com filhos:** `F0210` = 03 ou 04.\n-   **Responsável mulher, sem cônjuge, com filhos:** `F0210` = 05 ou 06.\n-   **Viviam em união** (nupcialidade, `P0280`): pessoas de 10 anos ou mais que viviam com cônjuge ou companheiro(a) no momento da entrevista."
+    }
+  },
+  "variants": []
+}

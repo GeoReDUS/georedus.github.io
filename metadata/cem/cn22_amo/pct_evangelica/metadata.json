@@ -1,0 +1,25 @@
+{
+  "indicator_id": "pct_evangelica",
+  "variable_id": "pct_evangelica",
+  "docKey": "pct_evangelica",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Religião",
+  "indicator_label": "Pessoas evangélicas",
+  "variant_label": "Evangélica",
+  "measure_unit": "% das pessoas de 10 anos ou mais com religião declarada",
+  "doc": {
+    "id": "pct_evangelica",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P0410}_i = 2)}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de pessoas de religião evangélica (`P0410 = 2`), entre as pessoas de 10 anos ou mais (`P0180` de 03 a 17) com religião declarada (`P0410` diferente de 8 e 9), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Rio Branco (AC), 47,1% das pessoas de 10 anos ou mais com religião declarada são evangélicas em 2022.",
+    "pagina": {
+      "id": "cn22_amo05_religiao",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo05_religiao.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo05_religiao.html",
+      "titulo": "Religião | amo05",
+      "definicoes": "-   **Universo:** pessoas de 10 anos ou mais (`P0180` de 03 a 17), com religião declarada (`P0410` sem os códigos 8 e 9).\n-   **Grupos** (`P0410`, público): 1 Católica, 2 Evangélicas, 3 Espírita, 4 Umbanda e Candomblé, 5 Tradições indígenas, 6 Outras, 7 Sem religião."
+    }
+  },
+  "variants": []
+}

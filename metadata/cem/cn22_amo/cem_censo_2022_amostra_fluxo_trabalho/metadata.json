@@ -1,0 +1,25 @@
+{
+  "indicator_id": "cem_censo_2022_amostra_fluxo_trabalho",
+  "variable_id": "cem_censo_2022_amostra_fluxo_trabalho",
+  "docKey": "fluxo_trabalho",
+  "isFlow": true,
+  "skip": false,
+  "indicator_path": "Mobilidade / _ / Deslocamento",
+  "indicator_label": "Fluxos de trabalho entre municípios",
+  "variant_label": "Fluxos de trabalho entre municípios",
+  "measure_unit": "pessoas",
+  "doc": {
+    "id": "fluxo_trabalho",
+    "formula": "F_{o,d} = \\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P0080}_i = o)\\,\\mathbf{1}(\\mathrm{P1140}_i = d)",
+    "descricao": "O indicador mostra quantos ocupados de 10 anos ou mais (`P0960 = 1`) moram no município de origem (`P0080`) e trabalham no município de destino: em outro município (`P1140`, com `P1120 = 3`) ou no próprio, em casa ou fora (`P1120` = 1 ou 2), que forma o par interno. É estimado por área de ponderação de residência e somado por par de municípios, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "Em 2022, 50.017 pessoas moravam em Duque de Caxias (RJ) e trabalhavam no Rio de Janeiro (RJ).",
+    "pagina": {
+      "id": "cn22_amo11_deslocamento",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo11_deslocamento.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo11_deslocamento.html",
+      "titulo": "Deslocamento | amo11",
+      "definicoes": "-   **Trabalhadores que se deslocam:** ocupados de 10 anos ou mais que trabalham fora do domicílio e voltam para casa 3 dias ou mais por semana (`P1160 = 1`). É o universo das Tabelas 10.2 e 10.3.\n-   **Meio principal** (`P1170`), em quatro grupos:\n    -   transporte coletivo: ônibus, BRT, trem ou metrô (08, 09, 10);\n    -   automóvel e táxi (05, 06);\n    -   moto e mototáxi (03, 04);\n    -   a pé e bicicleta (01, 02). O código 99 (ignorado) sai do denominador.\n-   **Tempo:** `P1190` em minutos, só com tempo informado (`P1180` de 1 a 7). “Mais de 1 hora” corresponde a `P1180` de 5 a 7.\n-   **Trabalha em outro município:** `P1120 = 3`, entre os ocupados de 10 anos ou mais (`P0960 = 1`).\n-   **Fluxos entre municípios** (só com o controlado): o Censo traz o destino só por município, `P1140` para o trabalho (com `P1120 = 3`) e `P0820` para a escola (com `P0800 = 2`), então não existe fluxo entre áreas de ponderação. Quem trabalha no próprio município, em casa ou fora (`P1120` = 1 ou 2), ou estuda nele (`P0800 = 1`) forma o par interno, do município para ele mesmo. Quem trabalha ou estuda no exterior ou em mais de um município (`P1120` = 4 ou 5; `P0800 = 3`) fica de fora. Na GeoReDUS, os fluxos são somados por par de municípios; cada município é um ponto no seu centro populacional, e os pontos se agrupam por UF e regiões do IBGE ao afastar o mapa."
+    }
+  },
+  "variants": []
+}

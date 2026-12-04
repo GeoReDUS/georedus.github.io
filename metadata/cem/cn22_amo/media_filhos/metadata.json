@@ -1,0 +1,25 @@
+{
+  "indicator_id": "media_filhos",
+  "variable_id": "media_filhos",
+  "docKey": "media_filhos",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Famílias e fecundidade",
+  "indicator_label": "Filhos nascidos vivos",
+  "variant_label": "Filhos nascidos vivos (média)",
+  "measure_unit": "filhos por mulher de 12 anos ou mais",
+  "doc": {
+    "id": "media_filhos",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathrm{P0340}_i}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a média de filhos nascidos vivos (`P0340`) das mulheres de 12 anos ou mais, isto é, das mulheres (`P0150 = 2`) com a pergunta respondida, por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Macapá (AP), as mulheres de 12 anos ou mais tiveram em média 1,8 filho nascido vivo, segundo o Censo 2022.",
+    "pagina": {
+      "id": "cn22_amo04_fecundidade",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo04_fecundidade.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo04_fecundidade.html",
+      "titulo": "Fecundidade | amo04",
+      "definicoes": "-   **Universo:** mulheres de 12 anos ou mais (`P0150 = 2` com `P0340` respondida; a faixa `P0180` 03 vai de 10 a 14 anos e não separa os 12).\n-   **Filhos tidos nascidos vivos:** `P0340`.\n-   **Fecundidade recente:** teve filho nascido vivo no período de referência de 12 meses (`P0400 = 1`)."
+    }
+  },
+  "variants": []
+}

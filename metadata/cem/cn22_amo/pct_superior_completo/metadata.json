@@ -1,0 +1,25 @@
+{
+  "indicator_id": "pct_superior_completo",
+  "variable_id": "pct_superior_completo",
+  "docKey": "pct_superior_completo",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Escolaridade",
+  "indicator_label": "Superior completo",
+  "variant_label": "Superior completo",
+  "measure_unit": "% das pessoas de 25 anos ou mais",
+  "doc": {
+    "id": "pct_superior_completo",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P0760}_i = 7)}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de pessoas de 25 anos ou mais (`P0180` de 06 a 17) com ensino superior completo (`P0760 = 7`), entre as que têm o nível de instrução preenchido, por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Vitória (ES), 41,8% das pessoas de 25 anos ou mais têm ensino superior completo em 2022.",
+    "pagina": {
+      "id": "cn22_amo08_educacao",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo08_educacao.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo08_educacao.html",
+      "titulo": "Educação | amo08",
+      "definicoes": "-   **Taxa de alfabetização:** pessoas de 15 anos ou mais alfabetizadas (`P0640 = 1`), sobre o total do grupo.\n-   **Ensino superior completo:** `P0760` = 7, entre pessoas de 25 anos ou mais.\n-   **Anos de estudo** (`P0790`): variável contínua, calculada pelo IBGE a partir do curso e série."
+    }
+  },
+  "variants": []
+}

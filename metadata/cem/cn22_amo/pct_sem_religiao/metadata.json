@@ -1,0 +1,25 @@
+{
+  "indicator_id": "pct_sem_religiao",
+  "variable_id": "pct_sem_religiao",
+  "docKey": "pct_sem_religiao",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Religião",
+  "indicator_label": "Pessoas sem religião",
+  "variant_label": "Sem religião",
+  "measure_unit": "% das pessoas de 10 anos ou mais com religião declarada",
+  "doc": {
+    "id": "pct_sem_religiao",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P0410}_i = 7)}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de pessoas sem religião (`P0410 = 7`), entre as pessoas de 10 anos ou mais (`P0180` de 03 a 17) com religião declarada (`P0410` diferente de 8 e 9), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Duque de Caxias (RJ), 19,2% das pessoas de 10 anos ou mais com religião declarada não têm religião em 2022.",
+    "pagina": {
+      "id": "cn22_amo05_religiao",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo05_religiao.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo05_religiao.html",
+      "titulo": "Religião | amo05",
+      "definicoes": "-   **Universo:** pessoas de 10 anos ou mais (`P0180` de 03 a 17), com religião declarada (`P0410` sem os códigos 8 e 9).\n-   **Grupos** (`P0410`, público): 1 Católica, 2 Evangélicas, 3 Espírita, 4 Umbanda e Candomblé, 5 Tradições indígenas, 6 Outras, 7 Sem religião."
+    }
+  },
+  "variants": []
+}

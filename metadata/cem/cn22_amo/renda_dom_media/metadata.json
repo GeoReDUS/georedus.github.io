@@ -1,0 +1,50 @@
+{
+  "indicator_id": "renda_dom_media",
+  "variable_id": "renda_dom_media",
+  "docKey": "renda_dom_media",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Renda",
+  "indicator_label": "Domiciliar per capita",
+  "variant_label": "Domiciliar per capita (média)",
+  "measure_unit": "R$ por morador (jul/2022)",
+  "doc": {
+    "id": "renda_dom_media",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathrm{D0360}_i}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a média do rendimento domiciliar per capita (`D0360`) dos domicílios particulares permanentes ocupados (`D0130 = 01`) com rendimento informado, ponderada pelos domicílios, em reais de julho de 2022, por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Curitiba (PR), o rendimento domiciliar per capita médio é de R\\$ 3.570 em 2022.",
+    "pagina": {
+      "id": "cn22_amo10_rendimento",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo10_rendimento.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo10_rendimento.html",
+      "titulo": "Rendimento | amo10",
+      "definicoes": "-   **Rendimento domiciliar per capita** (`D0360`): universo de domicílios particulares permanentes ocupados (`D0130 = 01`).\n-   **Rendimento do trabalho** (`P1080`): pessoas de 10 anos ou mais, ocupadas, com rendimento de trabalho.\n-   A mediana exige os valores individuais por AP: com 14.270 áreas, a etapa de mediana traz para a memória só três colunas (`geo`, valor, peso) por vez.\n-   **Faixas de renda para a GeoReDUS:** a mediana não se soma de AP para município, mas a distribuição em faixas sim. A GeoReDUS recebe, por AP, a distribuição em faixas (com o sigilo do BME) e interpola a mediana municipal na distribuição somada. Como a renda declarada se amontoa em valores redondos e no salário mínimo, cada um desses valores (`PONTOS_RENDA`, em `config.R`) é uma faixa de um valor só; a seção 4.1 mede o erro contra a mediana municipal exata."
+    }
+  },
+  "variants": [
+    {
+      "indicator_id": "renda_dom_media",
+      "variable_id": "renda_dom_mediana",
+      "docKey": "renda_dom_mediana",
+      "isFlow": false,
+      "skip": false,
+      "indicator_path": "População e domicílios / 2022 / Renda",
+      "indicator_label": "Domiciliar per capita",
+      "variant_label": "Domiciliar per capita (mediana)",
+      "measure_unit": "R$ por morador (jul/2022)",
+      "doc": {
+        "id": "renda_dom_mediana",
+        "formula": "\\operatorname{mediana}_w \\{\\mathrm{D0360}_i : i \\in U\\}",
+        "descricao": "O indicador mostra a mediana do rendimento domiciliar per capita (`D0360`) dos domicílios particulares permanentes ocupados (`D0130 = 01`) com rendimento informado, ponderada pelos domicílios, em reais de julho de 2022, por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE. Por área de ponderação, é a mediana ponderada dos microdados; por município, é interpolada na distribuição do rendimento em faixas somada das áreas de ponderação.",
+        "leitura": "No município de Recife (PE), metade dos domicílios tem rendimento domiciliar per capita de até R\\$ 1.200 em 2022.",
+        "pagina": {
+          "id": "cn22_amo10_rendimento",
+          "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo10_rendimento.html",
+          "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo10_rendimento.html",
+          "titulo": "Rendimento | amo10",
+          "definicoes": "-   **Rendimento domiciliar per capita** (`D0360`): universo de domicílios particulares permanentes ocupados (`D0130 = 01`).\n-   **Rendimento do trabalho** (`P1080`): pessoas de 10 anos ou mais, ocupadas, com rendimento de trabalho.\n-   A mediana exige os valores individuais por AP: com 14.270 áreas, a etapa de mediana traz para a memória só três colunas (`geo`, valor, peso) por vez.\n-   **Faixas de renda para a GeoReDUS:** a mediana não se soma de AP para município, mas a distribuição em faixas sim. A GeoReDUS recebe, por AP, a distribuição em faixas (com o sigilo do BME) e interpola a mediana municipal na distribuição somada. Como a renda declarada se amontoa em valores redondos e no salário mínimo, cada um desses valores (`PONTOS_RENDA`, em `config.R`) é uma faixa de um valor só; a seção 4.1 mede o erro contra a mediana municipal exata."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "indicator_id": "pct_obitos_60_mais",
+  "variable_id": "pct_obitos_60_mais",
+  "docKey": "pct_obitos_60_mais",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Óbitos",
+  "indicator_label": "Óbitos de moradores (2019 a 2022)",
+  "variant_label": "De pessoas com 60 anos ou mais",
+  "measure_unit": "% dos óbitos com idade informada",
+  "doc": {
+    "id": "pct_obitos_60_mais",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{M0170}_i \\in \\{13, \\dots, 17\\})}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de óbitos de pessoas com 60 anos ou mais (`M0170` de 13 a 17), entre os óbitos de moradores ocorridos de janeiro de 2019 a julho de 2022 com idade informada (`M0170` diferente de 99), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Porto Alegre (RS), 77,0% dos óbitos de moradores entre 2019 e 2022 foram de pessoas com 60 anos ou mais.",
+    "pagina": {
+      "id": "cn22_amo12_mortalidade",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo12_mortalidade.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo12_mortalidade.html",
+      "titulo": "Mortalidade | amo12",
+      "definicoes": "-   **Universo:** óbitos de moradores do domicílio ocorridos entre janeiro de 2019 e julho de 2022 (todo o registro `mortalidade`; o próprio arquivo já filtra por `D0340 = 1` nos domicílios).\n-   **Peso do óbito:** o registro de mortalidade tem peso próprio (`M0110`/`M0111`), diferente do peso de pessoas ou domicílios.\n-   **Óbitos por 1.000 domicílios:** uma razão simples entre o total ponderado de óbitos e o total ponderado de domicílios do mesmo nível, útil como indicador comparável entre UFs sem precisar de dados de população por idade."
+    }
+  },
+  "variants": [
+    {
+      "indicator_id": "pct_obitos_60_mais",
+      "variable_id": "pct_obitos_homens",
+      "docKey": "pct_obitos_homens",
+      "isFlow": false,
+      "skip": false,
+      "indicator_path": "População e domicílios / 2022 / Óbitos",
+      "indicator_label": "Óbitos de moradores (2019 a 2022)",
+      "variant_label": "De homens",
+      "measure_unit": "% dos óbitos com sexo informado",
+      "doc": {
+        "id": "pct_obitos_homens",
+        "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{M0160}_i = 1)}{\\sum_{i \\in U} w_i}",
+        "descricao": "O indicador mostra a porcentagem de óbitos de homens (`M0160 = 1`), entre os óbitos de moradores ocorridos de janeiro de 2019 a julho de 2022 com sexo informado (`M0160` diferente de 9), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+        "leitura": "No município de Palmas (TO), 65,8% dos óbitos de moradores entre 2019 e 2022 foram de homens.",
+        "pagina": {
+          "id": "cn22_amo12_mortalidade",
+          "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo12_mortalidade.html",
+          "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo12_mortalidade.html",
+          "titulo": "Mortalidade | amo12",
+          "definicoes": "-   **Universo:** óbitos de moradores do domicílio ocorridos entre janeiro de 2019 e julho de 2022 (todo o registro `mortalidade`; o próprio arquivo já filtra por `D0340 = 1` nos domicílios).\n-   **Peso do óbito:** o registro de mortalidade tem peso próprio (`M0110`/`M0111`), diferente do peso de pessoas ou domicílios.\n-   **Óbitos por 1.000 domicílios:** uma razão simples entre o total ponderado de óbitos e o total ponderado de domicílios do mesmo nível, útil como indicador comparável entre UFs sem precisar de dados de população por idade."
+        }
+      }
+    }
+  ]
+}

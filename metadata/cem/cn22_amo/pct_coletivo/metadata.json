@@ -1,0 +1,50 @@
+{
+  "indicator_id": "pct_coletivo",
+  "variable_id": "pct_coletivo",
+  "docKey": "pct_coletivo",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "Mobilidade / _ / Deslocamento",
+  "indicator_label": "Modo de transporte para o trabalho",
+  "variant_label": "Transporte coletivo",
+  "measure_unit": "% dos trabalhadores com meio de transporte informado",
+  "doc": {
+    "id": "pct_coletivo",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P1170}_i \\in \\{08, 09, 10\\})}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de trabalhadores que vão ao trabalho de ônibus, BRT, trem ou metrô (`P1170` = 08, 09 ou 10), entre os que voltam para casa 3 dias ou mais por semana (`P1160 = 1`) e informaram o meio de transporte (`P1170` diferente de 99), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município do Rio de Janeiro (RJ), 49,0% dos trabalhadores vão ao trabalho de transporte coletivo em 2022.",
+    "pagina": {
+      "id": "cn22_amo11_deslocamento",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo11_deslocamento.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo11_deslocamento.html",
+      "titulo": "Deslocamento | amo11",
+      "definicoes": "-   **Trabalhadores que se deslocam:** ocupados de 10 anos ou mais que trabalham fora do domicílio e voltam para casa 3 dias ou mais por semana (`P1160 = 1`). É o universo das Tabelas 10.2 e 10.3.\n-   **Meio principal** (`P1170`), em quatro grupos:\n    -   transporte coletivo: ônibus, BRT, trem ou metrô (08, 09, 10);\n    -   automóvel e táxi (05, 06);\n    -   moto e mototáxi (03, 04);\n    -   a pé e bicicleta (01, 02). O código 99 (ignorado) sai do denominador.\n-   **Tempo:** `P1190` em minutos, só com tempo informado (`P1180` de 1 a 7). “Mais de 1 hora” corresponde a `P1180` de 5 a 7.\n-   **Trabalha em outro município:** `P1120 = 3`, entre os ocupados de 10 anos ou mais (`P0960 = 1`).\n-   **Fluxos entre municípios** (só com o controlado): o Censo traz o destino só por município, `P1140` para o trabalho (com `P1120 = 3`) e `P0820` para a escola (com `P0800 = 2`), então não existe fluxo entre áreas de ponderação. Quem trabalha no próprio município, em casa ou fora (`P1120` = 1 ou 2), ou estuda nele (`P0800 = 1`) forma o par interno, do município para ele mesmo. Quem trabalha ou estuda no exterior ou em mais de um município (`P1120` = 4 ou 5; `P0800 = 3`) fica de fora. Na GeoReDUS, os fluxos são somados por par de municípios; cada município é um ponto no seu centro populacional, e os pontos se agrupam por UF e regiões do IBGE ao afastar o mapa."
+    }
+  },
+  "variants": [
+    {
+      "indicator_id": "pct_coletivo",
+      "variable_id": "pct_ativo",
+      "docKey": "pct_ativo",
+      "isFlow": false,
+      "skip": false,
+      "indicator_path": "Mobilidade / _ / Deslocamento",
+      "indicator_label": "Modo de transporte para o trabalho",
+      "variant_label": "A pé ou de bicicleta",
+      "measure_unit": "% dos trabalhadores com meio de transporte informado",
+      "doc": {
+        "id": "pct_ativo",
+        "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P1170}_i \\in \\{01, 02\\})}{\\sum_{i \\in U} w_i}",
+        "descricao": "O indicador mostra a porcentagem de trabalhadores que vão ao trabalho a pé ou de bicicleta (`P1170` = 01 ou 02), entre os que voltam para casa 3 dias ou mais por semana (`P1160 = 1`) e informaram o meio de transporte (`P1170` diferente de 99), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+        "leitura": "No município de Macapá (AP), 26,4% dos trabalhadores vão ao trabalho a pé ou de bicicleta em 2022.",
+        "pagina": {
+          "id": "cn22_amo11_deslocamento",
+          "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo11_deslocamento.html",
+          "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo11_deslocamento.html",
+          "titulo": "Deslocamento | amo11",
+          "definicoes": "-   **Trabalhadores que se deslocam:** ocupados de 10 anos ou mais que trabalham fora do domicílio e voltam para casa 3 dias ou mais por semana (`P1160 = 1`). É o universo das Tabelas 10.2 e 10.3.\n-   **Meio principal** (`P1170`), em quatro grupos:\n    -   transporte coletivo: ônibus, BRT, trem ou metrô (08, 09, 10);\n    -   automóvel e táxi (05, 06);\n    -   moto e mototáxi (03, 04);\n    -   a pé e bicicleta (01, 02). O código 99 (ignorado) sai do denominador.\n-   **Tempo:** `P1190` em minutos, só com tempo informado (`P1180` de 1 a 7). “Mais de 1 hora” corresponde a `P1180` de 5 a 7.\n-   **Trabalha em outro município:** `P1120 = 3`, entre os ocupados de 10 anos ou mais (`P0960 = 1`).\n-   **Fluxos entre municípios** (só com o controlado): o Censo traz o destino só por município, `P1140` para o trabalho (com `P1120 = 3`) e `P0820` para a escola (com `P0800 = 2`), então não existe fluxo entre áreas de ponderação. Quem trabalha no próprio município, em casa ou fora (`P1120` = 1 ou 2), ou estuda nele (`P0800 = 1`) forma o par interno, do município para ele mesmo. Quem trabalha ou estuda no exterior ou em mais de um município (`P1120` = 4 ou 5; `P0800 = 3`) fica de fora. Na GeoReDUS, os fluxos são somados por par de municípios; cada município é um ponto no seu centro populacional, e os pontos se agrupam por UF e regiões do IBGE ao afastar o mapa."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "indicator_id": "anos_estudo_medio",
+  "variable_id": "anos_estudo_medio",
+  "docKey": "anos_estudo_medio",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Escolaridade",
+  "indicator_label": "Anos de estudo",
+  "variant_label": "Anos de estudo (média)",
+  "measure_unit": "anos de estudo",
+  "doc": {
+    "id": "anos_estudo_medio",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathrm{P0790}_i}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a média de anos de estudo (`P0790`) das pessoas de 25 anos ou mais (`P0180` de 06 a 17) com anos de estudo informados, por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Florianópolis (SC), as pessoas de 25 anos ou mais têm em média 12,6 anos de estudo em 2022.",
+    "pagina": {
+      "id": "cn22_amo08_educacao",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo08_educacao.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo08_educacao.html",
+      "titulo": "Educação | amo08",
+      "definicoes": "-   **Taxa de alfabetização:** pessoas de 15 anos ou mais alfabetizadas (`P0640 = 1`), sobre o total do grupo.\n-   **Ensino superior completo:** `P0760` = 7, entre pessoas de 25 anos ou mais.\n-   **Anos de estudo** (`P0790`): variável contínua, calculada pelo IBGE a partir do curso e série."
+    }
+  },
+  "variants": []
+}

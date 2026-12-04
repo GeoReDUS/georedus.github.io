@@ -1,0 +1,50 @@
+{
+  "indicator_id": "pct_deficiencia",
+  "variable_id": "pct_deficiencia",
+  "docKey": "pct_deficiencia",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Deficiência",
+  "indicator_label": "Pessoas com deficiência",
+  "variant_label": "Com deficiência",
+  "measure_unit": "% das pessoas de 2 anos ou mais",
+  "doc": {
+    "id": "pct_deficiencia",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P0470}_i = 1)}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de pessoas com deficiência (`P0470 = 1`), entre as pessoas de 2 anos ou mais (`P0470` diferente de 9), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Belém (PA), 8,5% das pessoas de 2 anos ou mais têm deficiência em 2022.",
+    "pagina": {
+      "id": "cn22_amo06_deficiencia",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo06_deficiencia.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo06_deficiencia.html",
+      "titulo": "Deficiência | amo06",
+      "definicoes": "-   **Universo:** pessoas com 2 anos ou mais de idade.\n-   **Pessoa com deficiência** (`P0470 = 1`): variável-síntese do IBGE — tem “não consegue de modo algum” ou “muita dificuldade” em pelo menos uma das quatro funções (enxergar, ouvir, andar, funções mentais).\n-   **Diagnóstico de autismo** (`P1200 = 1`): diagnosticado por profissional de saúde, sem recorte de idade no questionário."
+    }
+  },
+  "variants": [
+    {
+      "indicator_id": "pct_deficiencia",
+      "variable_id": "pct_autismo",
+      "docKey": "pct_autismo",
+      "isFlow": false,
+      "skip": false,
+      "indicator_path": "População e domicílios / 2022 / Deficiência",
+      "indicator_label": "Pessoas com deficiência",
+      "variant_label": "Diagnóstico de autismo",
+      "measure_unit": "% das pessoas com a pergunta respondida",
+      "doc": {
+        "id": "pct_autismo",
+        "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P1200}_i = 1)}{\\sum_{i \\in U} w_i}",
+        "descricao": "O indicador mostra a porcentagem de pessoas com diagnóstico de autismo feito por profissional de saúde (`P1200 = 1`), entre as que têm a pergunta respondida, por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+        "leitura": "No município de Cuiabá (MT), 1,6% das pessoas têm diagnóstico de autismo em 2022.",
+        "pagina": {
+          "id": "cn22_amo06_deficiencia",
+          "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo06_deficiencia.html",
+          "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo06_deficiencia.html",
+          "titulo": "Deficiência | amo06",
+          "definicoes": "-   **Universo:** pessoas com 2 anos ou mais de idade.\n-   **Pessoa com deficiência** (`P0470 = 1`): variável-síntese do IBGE — tem “não consegue de modo algum” ou “muita dificuldade” em pelo menos uma das quatro funções (enxergar, ouvir, andar, funções mentais).\n-   **Diagnóstico de autismo** (`P1200 = 1`): diagnosticado por profissional de saúde, sem recorte de idade no questionário."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "indicator_id": "taxa_ocupacao",
+  "variable_id": "taxa_ocupacao",
+  "docKey": "taxa_ocupacao",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Trabalho",
+  "indicator_label": "Ocupados na força de trabalho",
+  "variant_label": "Ocupados na força de trabalho",
+  "measure_unit": "% da força de trabalho de 14 anos ou mais",
+  "doc": {
+    "id": "taxa_ocupacao",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P0950}_i = 1)}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de pessoas ocupadas (`P0950 = 1`) entre as pessoas de 14 anos ou mais na força de trabalho (`P0930 = 1`), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE. É o complemento da taxa de desocupação.",
+    "leitura": "No município de Campo Grande (MS), 96,8% das pessoas de 14 anos ou mais na força de trabalho estão ocupadas em 2022.",
+    "pagina": {
+      "id": "cn22_amo09_trabalho",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo09_trabalho.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo09_trabalho.html",
+      "titulo": "Trabalho | amo09",
+      "definicoes": "-   **Universo:** pessoas de 14 anos ou mais (`P0920 = 1`).\n-   **Taxa de ocupação:** ocupados sobre a força de trabalho (`P0950 = 1` sobre `P0930 = 1`).\n-   **Informalidade:** ocupados sem carteira de trabalho assinada no trabalho principal (`P1000 = 2`), entre os empregados."
+    }
+  },
+  "variants": []
+}

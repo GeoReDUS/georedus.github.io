@@ -1,0 +1,25 @@
+{
+  "indicator_id": "pct_catolica",
+  "variable_id": "pct_catolica",
+  "docKey": "pct_catolica",
+  "isFlow": false,
+  "skip": false,
+  "indicator_path": "População e domicílios / 2022 / Religião",
+  "indicator_label": "Pessoas católicas",
+  "variant_label": "Católica",
+  "measure_unit": "% das pessoas de 10 anos ou mais com religião declarada",
+  "doc": {
+    "id": "pct_catolica",
+    "formula": "\\dfrac{\\sum_{i \\in U} w_i\\,\\mathbf{1}(\\mathrm{P0410}_i = 1)}{\\sum_{i \\in U} w_i}",
+    "descricao": "O indicador mostra a porcentagem de pessoas de religião católica apostólica romana (`P0410 = 1`), entre as pessoas de 10 anos ou mais (`P0180` de 03 a 17) com religião declarada (`P0410` diferente de 8 e 9), por área de ponderação e município, segundo a amostra do Censo Demográfico 2022 do IBGE.",
+    "leitura": "No município de Teresina (PI), 70,3% das pessoas de 10 anos ou mais com religião declarada são católicas em 2022.",
+    "pagina": {
+      "id": "cn22_amo05_religiao",
+      "url": "https://gilandrade.github.io/cn22-amo/r/cn22_amo05_religiao.html",
+      "origem": "C:\\Users\\9837292\\Documents\\GitHub\\cn22-amo\\docs\\r\\cn22_amo05_religiao.html",
+      "titulo": "Religião | amo05",
+      "definicoes": "-   **Universo:** pessoas de 10 anos ou mais (`P0180` de 03 a 17), com religião declarada (`P0410` sem os códigos 8 e 9).\n-   **Grupos** (`P0410`, público): 1 Católica, 2 Evangélicas, 3 Espírita, 4 Umbanda e Candomblé, 5 Tradições indígenas, 6 Outras, 7 Sem religião."
+    }
+  },
+  "variants": []
+}
