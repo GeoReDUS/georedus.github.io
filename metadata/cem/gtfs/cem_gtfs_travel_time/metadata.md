@@ -32,6 +32,7 @@ Matriz de tempo de viagem porta a porta entre todos os pares de hexágonos da á
 -   **Horário de partida**: janela de 60 minutos a partir das 07:00 do dia de referência, percorrida minuto a minuto. O valor publicado é a **mediana** dos tempos ao longo da janela, o que amortece a sorte de chegar ao ponto logo antes ou logo depois de um veículo.
 -   **Caminhada**: a 4,8 km/h, com no máximo 15 minutos por trecho de acesso ou de chegada ao transporte público. O limite vale também para uma viagem feita inteiramente a pé, então destinos próximos que exigiriam mais de 15 minutos de caminhada só aparecem se houver transporte público que os alcance.
 -   **Corte**: só aparecem os destinos alcançáveis em até 120 minutos.
+-   **Água**: hexágonos inteiramente sobre mar, baía ou lagoa (sem nenhum setor censitário) ficam fora da matriz, como origem e como destino. Como a grade cobre 3 km em volta das paradas, no litoral parte dela cai na água, e o R5 ligaria o centro desses hexágonos à rua mais próxima.
 -   **Assimetria**: o tempo de A até B pode diferir do de B até A, por causa de horários e sentidos das linhas.
 
 **Redes metropolitanas.** Onde linhas de cidades vizinhas se cruzam, as cidades são roteadas em uma rede única, com o GTFS de todas: São Paulo, Franco da Rocha e Jundiaí; Rio de Janeiro e Niterói; São José dos Campos e Jacareí. As redes de São Paulo e do Vale do Paraíba incluem também o GTFS da ARTESP e ampliam a grade com hexágonos em torno das paradas das linhas intermunicipais da região. Como os feeds não têm um dia em comum, cada rede usa a data de referência da sua cidade principal (São Paulo, Rio de Janeiro e São José dos Campos), e o serviço do dia de referência de cada feed é aplicado a essa data.
@@ -56,25 +57,30 @@ Matriz de tempo de viagem porta a porta entre todos os pares de hexágonos da á
 | Cidade | Fonte do GTFS | Dia útil de referência | Tempo de viagem | Rede de roteamento |
 |-----------|-----------|-----------|-----------|-----------|
 | Belo Horizonte (MG) | SUMOB (PBH) | 02/01/2024 (terça) | 02/01/2024 (terça) | Própria |
+| Bragança Paulista (SP) | Cittamobi | 28/10/2026 (quarta) | 28/10/2026 (quarta) | Própria |
 | Campinas (SP) | Cittamobi | 21/07/2026 (terça) | 21/07/2026 (terça) | Própria |
 | Curitiba (PR) | Cittamobi | 02/01/2024 (terça) | 02/01/2024 (terça) | Própria |
 | Fortaleza (CE) | Cittamobi | 01/01/2026 (quinta) | 01/01/2026 (quinta) | Própria |
+| Franca (SP) | Cittamobi | 03/11/2026 (terça) | 03/11/2026 (terça) | Própria |
 | Franco da Rocha (SP) | Cittamobi | 29/10/2026 (quinta) | 04/11/2026 (quarta) | São Paulo (RM) |
 | Jacareí (SP) | Cittamobi | 03/11/2026 (terça) | 03/11/2026 (terça) | Vale do Paraíba (RM) |
 | Juazeiro (BA) | Cittamobi | 07/09/2026 (segunda) | 07/09/2026 (segunda) | Própria |
 | Juiz de Fora (MG) | Cittamobi | 04/08/2026 (terça) | 04/08/2026 (terça) | Própria |
 | Jundiaí (SP) | Cittamobi | 14/10/2026 (quarta) | 04/11/2026 (quarta) | São Paulo (RM) |
+| Macaé (RJ) | Cittamobi | 04/11/2026 (quarta) | 04/11/2026 (quarta) | Própria |
 | Maceió (AL) | Cittamobi | 23/07/2026 (quinta) | 23/07/2026 (quinta) | Própria |
+| Niterói (RJ) | Cittamobi | 04/11/2026 (quarta) | 04/11/2026 (quarta) | Rio de Janeiro (RM) |
 | Pelotas (RS) | Cittamobi | 20/08/2026 (quinta) | 20/08/2026 (quinta) | Própria |
 | Porto Alegre (RS) | EPTC | 16/09/2025 (terça) | 16/09/2025 (terça) | Própria |
 | Rio de Janeiro (RJ) | SMTR (Prefeitura do Rio) | 04/11/2026 (quarta) | 04/11/2026 (quarta) | Rio de Janeiro (RM) |
 | Salvador (BA) | Cittamobi | 20/08/2026 (quinta) | 20/08/2026 (quinta) | Própria |
+| São José dos Campos (SP) | Cittamobi | 03/11/2026 (terça) | 03/11/2026 (terça) | Vale do Paraíba (RM) |
 | São Luís (MA) | Cittamobi | 20/05/2025 (terça) | 20/05/2025 (terça) | Própria |
 | São Paulo (SP) | SPTrans e ARTESP | 04/11/2026 (quarta) | 04/11/2026 (quarta) | São Paulo (RM) |
 | Sorocaba (SP) | Cittamobi | 21/07/2026 (terça) | 21/07/2026 (terça) | Própria |
 | Uberlândia (MG) | Cittamobi | 19/08/2026 (quarta) | 19/08/2026 (quarta) | Própria |
 
-Datas conforme o processamento de 11/11/2026.
+Datas conforme o processamento de 16/12/2026.
 
 
 ## Fonte dos dados

@@ -15,7 +15,7 @@
   "section": {
     "id": "tempo-de-viagem",
     "title": "Tempo de viagem",
-    "details": "Matriz de tempo de viagem porta a porta entre todos os pares de hexágonos da área de estudo, calculada com o [R5](https://github.com/conveyal/r5) (via [r5py](https://r5py.readthedocs.io/)) a partir do GTFS e da rede viária do OpenStreetMap. Ao clicar em um hexágono, o mapa colore os demais pelo tempo até eles, em faixas de 0–15, 15–30, 30–60, 60–90 e 90–120 minutos. A camada aparece a partir do zoom 9.\n\n-   **Trajeto**: do centro do hexágono de origem ao centro do de destino, combinando caminhada e transporte público. O tempo inclui caminhada, espera, tempo a bordo e transferências.\n-   **Horário de partida**: janela de 60 minutos a partir das 07:00 do dia de referência, percorrida minuto a minuto. O valor publicado é a **mediana** dos tempos ao longo da janela, o que amortece a sorte de chegar ao ponto logo antes ou logo depois de um veículo.\n-   **Caminhada**: a 4,8 km/h, com no máximo 15 minutos por trecho de acesso ou de chegada ao transporte público. O limite vale também para uma viagem feita inteiramente a pé, então destinos próximos que exigiriam mais de 15 minutos de caminhada só aparecem se houver transporte público que os alcance.\n-   **Corte**: só aparecem os destinos alcançáveis em até 120 minutos.\n-   **Assimetria**: o tempo de A até B pode diferir do de B até A, por causa de horários e sentidos das linhas.\n\n**Redes metropolitanas.** Onde linhas de cidades vizinhas se cruzam, as cidades são roteadas em uma rede única, com o GTFS de todas: São Paulo, Franco da Rocha e Jundiaí; Rio de Janeiro e Niterói; São José dos Campos e Jacareí. As redes de São Paulo e do Vale do Paraíba incluem também o GTFS da ARTESP e ampliam a grade com hexágonos em torno das paradas das linhas intermunicipais da região. Como os feeds não têm um dia em comum, cada rede usa a data de referência da sua cidade principal (São Paulo, Rio de Janeiro e São José dos Campos), e o serviço do dia de referência de cada feed é aplicado a essa data."
+    "details": "Matriz de tempo de viagem porta a porta entre todos os pares de hexágonos da área de estudo, calculada com o [R5](https://github.com/conveyal/r5) (via [r5py](https://r5py.readthedocs.io/)) a partir do GTFS e da rede viária do OpenStreetMap. Ao clicar em um hexágono, o mapa colore os demais pelo tempo até eles, em faixas de 0–15, 15–30, 30–60, 60–90 e 90–120 minutos. A camada aparece a partir do zoom 9.\n\n-   **Trajeto**: do centro do hexágono de origem ao centro do de destino, combinando caminhada e transporte público. O tempo inclui caminhada, espera, tempo a bordo e transferências.\n-   **Horário de partida**: janela de 60 minutos a partir das 07:00 do dia de referência, percorrida minuto a minuto. O valor publicado é a **mediana** dos tempos ao longo da janela, o que amortece a sorte de chegar ao ponto logo antes ou logo depois de um veículo.\n-   **Caminhada**: a 4,8 km/h, com no máximo 15 minutos por trecho de acesso ou de chegada ao transporte público. O limite vale também para uma viagem feita inteiramente a pé, então destinos próximos que exigiriam mais de 15 minutos de caminhada só aparecem se houver transporte público que os alcance.\n-   **Corte**: só aparecem os destinos alcançáveis em até 120 minutos.\n-   **Água**: hexágonos inteiramente sobre mar, baía ou lagoa (sem nenhum setor censitário) ficam fora da matriz, como origem e como destino. Como a grade cobre 3 km em volta das paradas, no litoral parte dela cai na água, e o R5 ligaria o centro desses hexágonos à rua mais próxima.\n-   **Assimetria**: o tempo de A até B pode diferir do de B até A, por causa de horários e sentidos das linhas.\n\n**Redes metropolitanas.** Onde linhas de cidades vizinhas se cruzam, as cidades são roteadas em uma rede única, com o GTFS de todas: São Paulo, Franco da Rocha e Jundiaí; Rio de Janeiro e Niterói; São José dos Campos e Jacareí. As redes de São Paulo e do Vale do Paraíba incluem também o GTFS da ARTESP e ampliam a grade com hexágonos em torno das paradas das linhas intermunicipais da região. Como os feeds não têm um dia em comum, cada rede usa a data de referência da sua cidade principal (São Paulo, Rio de Janeiro e São José dos Campos), e o serviço do dia de referência de cada feed é aplicado a essa data."
   },
   "cities": [
     {
@@ -25,6 +25,15 @@
       "Modos no feed": "ônibus",
       "Dia útil de referência": "02/01/2024 (terça)",
       "Tempo de viagem": "02/01/2024 (terça)",
+      "Rede de roteamento": "Própria"
+    },
+    {
+      "Cidade": "Bragança Paulista (SP)",
+      "Código IBGE": "3507605",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus",
+      "Dia útil de referência": "28/10/2026 (quarta)",
+      "Tempo de viagem": "28/10/2026 (quarta)",
       "Rede de roteamento": "Própria"
     },
     {
@@ -52,6 +61,15 @@
       "Modos no feed": "ônibus, metrô",
       "Dia útil de referência": "01/01/2026 (quinta)",
       "Tempo de viagem": "01/01/2026 (quinta)",
+      "Rede de roteamento": "Própria"
+    },
+    {
+      "Cidade": "Franca (SP)",
+      "Código IBGE": "3516200",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus",
+      "Dia útil de referência": "03/11/2026 (terça)",
+      "Tempo de viagem": "03/11/2026 (terça)",
       "Rede de roteamento": "Própria"
     },
     {
@@ -100,6 +118,15 @@
       "Rede de roteamento": "São Paulo (RM)"
     },
     {
+      "Cidade": "Macaé (RJ)",
+      "Código IBGE": "3302403",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus",
+      "Dia útil de referência": "04/11/2026 (quarta)",
+      "Tempo de viagem": "04/11/2026 (quarta)",
+      "Rede de roteamento": "Própria"
+    },
+    {
       "Cidade": "Maceió (AL)",
       "Código IBGE": "2704302",
       "Fonte do GTFS": "Cittamobi",
@@ -107,6 +134,15 @@
       "Dia útil de referência": "23/07/2026 (quinta)",
       "Tempo de viagem": "23/07/2026 (quinta)",
       "Rede de roteamento": "Própria"
+    },
+    {
+      "Cidade": "Niterói (RJ)",
+      "Código IBGE": "3303302",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus, balsa",
+      "Dia útil de referência": "04/11/2026 (quarta)",
+      "Tempo de viagem": "04/11/2026 (quarta)",
+      "Rede de roteamento": "Rio de Janeiro (RM)"
     },
     {
       "Cidade": "Pelotas (RS)",
@@ -143,6 +179,15 @@
       "Dia útil de referência": "20/08/2026 (quinta)",
       "Tempo de viagem": "20/08/2026 (quinta)",
       "Rede de roteamento": "Própria"
+    },
+    {
+      "Cidade": "São José dos Campos (SP)",
+      "Código IBGE": "3549904",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus",
+      "Dia útil de referência": "03/11/2026 (terça)",
+      "Tempo de viagem": "03/11/2026 (terça)",
+      "Rede de roteamento": "Vale do Paraíba (RM)"
     },
     {
       "Cidade": "São Luís (MA)",

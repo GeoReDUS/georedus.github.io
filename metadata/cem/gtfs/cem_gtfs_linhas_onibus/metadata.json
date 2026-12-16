@@ -3,7 +3,7 @@
   "label": "Ônibus",
   "group": "Linhas",
   "path": "Mobilidade / _ / Linhas",
-  "skip": "['$not', ['$in', ['3106200', '3550308', '3304557', '4106902', '4314902', '3509502', '2304400', '2918407', '3136702', '2704302', '2111300', '3552205', '3170206', '3516408', '3524402', '2611101', '3525904', '4314407', '2905701', '2927408'], ['$get', 'municipioId']]]\n",
+  "skip": "['$not', ['$in', ['3106200', '3550308', '3304557', '4106902', '4314902', '3509502', '2304400', '2918407', '3136702', '2704302', '2111300', '3552205', '3170206', '3516408', '3524402', '2611101', '3525904', '4314407', '2905701', '2927408', '3302403', '3303302', '3507605', '3516200', '3549904'], ['$get', 'municipioId']]]",
   "enabledMunicipios": [
     "3106200",
     "3550308",
@@ -24,19 +24,24 @@
     "3525904",
     "4314407",
     "2905701",
-    "2927408"
+    "2927408",
+    "3302403",
+    "3303302",
+    "3507605",
+    "3516200",
+    "3549904"
   ],
   "doc": {
     "id": "cem_gtfs_linhas_onibus",
-    "formula": "$f_r = \\frac{1}{n_H} \\sum_{h \\in H} \\max_d n_{r,d,h}$, só linhas com `route_type` 3, 200 ou 700 (ou sem tipo reconhecido)",
-    "descricao": "Linhas de ônibus, com espessura proporcional à frequência média (partidas por hora) no período selecionado.",
+    "formula": "$f_r = \\frac{1}{n_H} \\sum_{h \\in H} \\max_d n_{r,d,h}$, só linhas com `route_type` 3, 200 ou 700 (ou sem tipo reconhecido) dos feeds das cidades",
+    "descricao": "Linhas de ônibus dos feeds das cidades, com espessura proporcional à frequência média (partidas por hora) no período selecionado.",
     "leitura": "Uma linha de ônibus com frequência 4 parte, em média, a cada 15 minutos no seu sentido mais frequente durante o período selecionado.",
     "sectionId": "linhas"
   },
   "section": {
     "id": "linhas",
     "title": "Linhas",
-    "details": "Cada feição é o traçado de uma linha (rota do GTFS) dentro de um município. Linhas intermunicipais são recortadas em um trecho por município, para que o trecho comum não seja desenhado duas vezes quando vários municípios estão visíveis. O traçado é o da primeira viagem da linha no feed, então uma rota de ida e volta aparece com o traçado de um só sentido.\n\n**Frequência.** Para a linha $r$ e a faixa horária $h$, conta-se o número de corridas $n_{r,d,h}$ que **iniciam** na faixa em cada sentido $d$. Uma corrida que apenas atravessa a faixa não representa nova oportunidade de embarque. Toma-se o sentido mais frequente: somar ida e volta faria o intervalo parecer metade do que o passageiro de fato espera em um ponto. O headway da faixa é $60 / \\max_d n_{r,d,h}$ minutos, e feeds sem indicação de sentido tratam a linha como de sentido único. O cálculo supõe corridas regulares dentro da hora.\n\nNo mapa, a espessura da linha é a frequência média, em partidas por hora, nas faixas do período selecionado ($H$, com $n_H$ faixas). Faixas em que nenhuma corrida da linha se inicia contam como zero. A escala de espessuras é fixa, calculada sobre o dia inteiro de todas as linhas do município: mover o controle de horário muda a espessura de cada linha, mas não a legenda.\n\nAs informações exibidas ao passar o cursor são:\n\n-   **Tipo da linha**: o código `route_type` do GTFS (0 bonde/VLT, 1 metrô, 2 trem, 3 ônibus, 4 balsa, 702 BRT; 200 e 700 são tipos estendidos de ônibus usados no Rio de Janeiro).\n-   **Paradas**: paradas distintas que a linha atende no feed, sem recorte de dia ou de horário.\n-   **Headway mínimo**: o menor headway da linha entre as 24 faixas do dia.\n\nAs camadas por modo filtram as linhas pelo `route_type` declarado no feed. A classificação segue o que o feed declara: um sistema de BRT cadastrado como ônibus comum aparece na camada Ônibus. Cada camada por modo só fica disponível nos municípios em que o feed traz aquele modo."
+    "details": "Cada feição é o traçado de uma linha (rota do GTFS) dentro de um município. Linhas intermunicipais são recortadas em um trecho por município, para que o trecho comum não seja desenhado duas vezes quando vários municípios estão visíveis. O traçado é o da primeira viagem da linha no feed, então uma rota de ida e volta aparece com o traçado de um só sentido.\n\n**Frequência.** Para a linha $r$ e a faixa horária $h$, conta-se o número de corridas $n_{r,d,h}$ que **iniciam** na faixa em cada sentido $d$. Uma corrida que apenas atravessa a faixa não representa nova oportunidade de embarque. Toma-se o sentido mais frequente: somar ida e volta faria o intervalo parecer metade do que o passageiro de fato espera em um ponto. O headway da faixa é $60 / \\max_d n_{r,d,h}$ minutos, e feeds sem indicação de sentido tratam a linha como de sentido único. O cálculo supõe corridas regulares dentro da hora.\n\nNo mapa, a espessura da linha é a frequência média, em partidas por hora, nas faixas do período selecionado ($H$, com $n_H$ faixas). Faixas em que nenhuma corrida da linha se inicia contam como zero. A escala de espessuras é fixa, calculada sobre o dia inteiro de todas as linhas do município: mover o controle de horário muda a espessura de cada linha, mas não a legenda.\n\nAs informações exibidas ao passar o cursor são:\n\n-   **Tipo da linha**: o código `route_type` do GTFS (0 bonde/VLT, 1 metrô, 2 trem, 3 ônibus, 4 balsa, 702 BRT; 200 e 700 são tipos estendidos de ônibus usados no Rio de Janeiro).\n-   **Paradas**: paradas distintas que a linha atende no feed, sem recorte de dia ou de horário.\n-   **Headway mínimo**: o menor headway da linha entre as 24 faixas do dia.\n\nAs camadas por modo filtram as linhas pelo `route_type` declarado no feed. A classificação segue o que o feed declara: um sistema de BRT cadastrado como ônibus comum aparece na camada Ônibus. Cada camada por modo só fica disponível nos municípios em que o feed traz aquele modo.\n\n**Ônibus metropolitanos.** As linhas intermunicipais do GTFS da ARTESP, feed estadual de São Paulo, formam uma camada à parte e ficam fora da camada Ônibus, que traz só as linhas dos feeds das cidades. A ARTESP tem dia útil de referência próprio, escolhido pela mesma regra das cidades, e as linhas são recortadas por município como as demais. A camada fica disponível nos municípios do estado de São Paulo atravessados por essas linhas."
   },
   "cities": [
     {
@@ -46,6 +51,15 @@
       "Modos no feed": "ônibus",
       "Dia útil de referência": "02/01/2024 (terça)",
       "Tempo de viagem": "02/01/2024 (terça)",
+      "Rede de roteamento": "Própria"
+    },
+    {
+      "Cidade": "Bragança Paulista (SP)",
+      "Código IBGE": "3507605",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus",
+      "Dia útil de referência": "28/10/2026 (quarta)",
+      "Tempo de viagem": "28/10/2026 (quarta)",
       "Rede de roteamento": "Própria"
     },
     {
@@ -73,6 +87,15 @@
       "Modos no feed": "ônibus, metrô",
       "Dia útil de referência": "01/01/2026 (quinta)",
       "Tempo de viagem": "01/01/2026 (quinta)",
+      "Rede de roteamento": "Própria"
+    },
+    {
+      "Cidade": "Franca (SP)",
+      "Código IBGE": "3516200",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus",
+      "Dia útil de referência": "03/11/2026 (terça)",
+      "Tempo de viagem": "03/11/2026 (terça)",
       "Rede de roteamento": "Própria"
     },
     {
@@ -121,6 +144,15 @@
       "Rede de roteamento": "São Paulo (RM)"
     },
     {
+      "Cidade": "Macaé (RJ)",
+      "Código IBGE": "3302403",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus",
+      "Dia útil de referência": "04/11/2026 (quarta)",
+      "Tempo de viagem": "04/11/2026 (quarta)",
+      "Rede de roteamento": "Própria"
+    },
+    {
       "Cidade": "Maceió (AL)",
       "Código IBGE": "2704302",
       "Fonte do GTFS": "Cittamobi",
@@ -128,6 +160,15 @@
       "Dia útil de referência": "23/07/2026 (quinta)",
       "Tempo de viagem": "23/07/2026 (quinta)",
       "Rede de roteamento": "Própria"
+    },
+    {
+      "Cidade": "Niterói (RJ)",
+      "Código IBGE": "3303302",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus, balsa",
+      "Dia útil de referência": "04/11/2026 (quarta)",
+      "Tempo de viagem": "04/11/2026 (quarta)",
+      "Rede de roteamento": "Rio de Janeiro (RM)"
     },
     {
       "Cidade": "Pelotas (RS)",
@@ -164,6 +205,15 @@
       "Dia útil de referência": "20/08/2026 (quinta)",
       "Tempo de viagem": "20/08/2026 (quinta)",
       "Rede de roteamento": "Própria"
+    },
+    {
+      "Cidade": "São José dos Campos (SP)",
+      "Código IBGE": "3549904",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus",
+      "Dia útil de referência": "03/11/2026 (terça)",
+      "Tempo de viagem": "03/11/2026 (terça)",
+      "Rede de roteamento": "Vale do Paraíba (RM)"
     },
     {
       "Cidade": "São Luís (MA)",

@@ -3,7 +3,7 @@
   "label": "Partidas por hora",
   "group": "Estações",
   "path": "Mobilidade / _ / Estações",
-  "skip": "['$not', ['$in', ['3106200', '3550308', '3304557', '4106902', '4314902', '3509502', '2304400', '2918407', '3136702', '2704302', '2111300', '3552205', '3170206', '3516408', '3524402', '2611101', '3525904', '4314407', '2905701', '2927408', '3170206'], ['$get', 'municipioId']]]\n",
+  "skip": "['$not', ['$in', ['3106200', '3550308', '3304557', '4106902', '4314902', '3509502', '2304400', '2918407', '3136702', '2704302', '2111300', '3552205', '3170206', '3516408', '3524402', '2611101', '3525904', '4314407', '2905701', '2927408', '3302403', '3303302', '3507605', '3516200', '3549904'], ['$get', 'municipioId']]]",
   "enabledMunicipios": [
     "3106200",
     "3550308",
@@ -24,7 +24,12 @@
     "3525904",
     "4314407",
     "2905701",
-    "2927408"
+    "2927408",
+    "3302403",
+    "3303302",
+    "3507605",
+    "3516200",
+    "3549904"
   ],
   "doc": {
     "id": "cem_gtfs_estacoes_departures_per_hour",
@@ -46,6 +51,15 @@
       "Modos no feed": "ônibus",
       "Dia útil de referência": "02/01/2024 (terça)",
       "Tempo de viagem": "02/01/2024 (terça)",
+      "Rede de roteamento": "Própria"
+    },
+    {
+      "Cidade": "Bragança Paulista (SP)",
+      "Código IBGE": "3507605",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus",
+      "Dia útil de referência": "28/10/2026 (quarta)",
+      "Tempo de viagem": "28/10/2026 (quarta)",
       "Rede de roteamento": "Própria"
     },
     {
@@ -73,6 +87,15 @@
       "Modos no feed": "ônibus, metrô",
       "Dia útil de referência": "01/01/2026 (quinta)",
       "Tempo de viagem": "01/01/2026 (quinta)",
+      "Rede de roteamento": "Própria"
+    },
+    {
+      "Cidade": "Franca (SP)",
+      "Código IBGE": "3516200",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus",
+      "Dia útil de referência": "03/11/2026 (terça)",
+      "Tempo de viagem": "03/11/2026 (terça)",
       "Rede de roteamento": "Própria"
     },
     {
@@ -121,6 +144,15 @@
       "Rede de roteamento": "São Paulo (RM)"
     },
     {
+      "Cidade": "Macaé (RJ)",
+      "Código IBGE": "3302403",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus",
+      "Dia útil de referência": "04/11/2026 (quarta)",
+      "Tempo de viagem": "04/11/2026 (quarta)",
+      "Rede de roteamento": "Própria"
+    },
+    {
       "Cidade": "Maceió (AL)",
       "Código IBGE": "2704302",
       "Fonte do GTFS": "Cittamobi",
@@ -128,6 +160,15 @@
       "Dia útil de referência": "23/07/2026 (quinta)",
       "Tempo de viagem": "23/07/2026 (quinta)",
       "Rede de roteamento": "Própria"
+    },
+    {
+      "Cidade": "Niterói (RJ)",
+      "Código IBGE": "3303302",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus, balsa",
+      "Dia útil de referência": "04/11/2026 (quarta)",
+      "Tempo de viagem": "04/11/2026 (quarta)",
+      "Rede de roteamento": "Rio de Janeiro (RM)"
     },
     {
       "Cidade": "Pelotas (RS)",
@@ -164,6 +205,15 @@
       "Dia útil de referência": "20/08/2026 (quinta)",
       "Tempo de viagem": "20/08/2026 (quinta)",
       "Rede de roteamento": "Própria"
+    },
+    {
+      "Cidade": "São José dos Campos (SP)",
+      "Código IBGE": "3549904",
+      "Fonte do GTFS": "Cittamobi",
+      "Modos no feed": "ônibus",
+      "Dia útil de referência": "03/11/2026 (terça)",
+      "Tempo de viagem": "03/11/2026 (terça)",
+      "Rede de roteamento": "Vale do Paraíba (RM)"
     },
     {
       "Cidade": "São Luís (MA)",

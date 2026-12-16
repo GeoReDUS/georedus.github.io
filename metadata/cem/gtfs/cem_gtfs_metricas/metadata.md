@@ -58,25 +58,30 @@ Ao passar o cursor, aparece também a **distância à parada mais próxima**: a 
 | Cidade | Fonte do GTFS | Dia útil de referência |
 |-----------|-----------|-----------|
 | Belo Horizonte (MG) | SUMOB (PBH) | 02/01/2024 (terça) |
+| Bragança Paulista (SP) | Cittamobi | 28/10/2026 (quarta) |
 | Campinas (SP) | Cittamobi | 21/07/2026 (terça) |
 | Curitiba (PR) | Cittamobi | 02/01/2024 (terça) |
 | Fortaleza (CE) | Cittamobi | 01/01/2026 (quinta) |
+| Franca (SP) | Cittamobi | 03/11/2026 (terça) |
 | Franco da Rocha (SP) | Cittamobi | 29/10/2026 (quinta) |
 | Jacareí (SP) | Cittamobi | 03/11/2026 (terça) |
 | Juazeiro (BA) | Cittamobi | 07/09/2026 (segunda) |
 | Juiz de Fora (MG) | Cittamobi | 04/08/2026 (terça) |
 | Jundiaí (SP) | Cittamobi | 14/10/2026 (quarta) |
+| Macaé (RJ) | Cittamobi | 04/11/2026 (quarta) |
 | Maceió (AL) | Cittamobi | 23/07/2026 (quinta) |
+| Niterói (RJ) | Cittamobi | 04/11/2026 (quarta) |
 | Pelotas (RS) | Cittamobi | 20/08/2026 (quinta) |
 | Porto Alegre (RS) | EPTC | 16/09/2025 (terça) |
 | Rio de Janeiro (RJ) | SMTR (Prefeitura do Rio) | 04/11/2026 (quarta) |
 | Salvador (BA) | Cittamobi | 20/08/2026 (quinta) |
+| São José dos Campos (SP) | Cittamobi | 03/11/2026 (terça) |
 | São Luís (MA) | Cittamobi | 20/05/2025 (terça) |
 | São Paulo (SP) | SPTrans e ARTESP | 04/11/2026 (quarta) |
 | Sorocaba (SP) | Cittamobi | 21/07/2026 (terça) |
 | Uberlândia (MG) | Cittamobi | 19/08/2026 (quarta) |
 
-Datas conforme o processamento de 11/11/2026.
+Datas conforme o processamento de 16/12/2026.
 
 
 ## Fonte dos dados

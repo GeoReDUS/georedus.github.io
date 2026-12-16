@@ -3,11 +3,11 @@
 
 ## Descrição do indicador
 
-Linhas de ônibus, com espessura proporcional à frequência média (partidas por hora) no período selecionado.
+Linhas de ônibus dos feeds das cidades, com espessura proporcional à frequência média (partidas por hora) no período selecionado.
 
 | Indicador | Cálculo | Como ler |
 |-----------|-----------|-----------|
-| **[Ônibus](https://gilandrade.github.io/process_gtfs/#linhas)** | $f_r = \frac{1}{n_H} \sum_{h \in H} \max_d n_{r,d,h}$, só linhas com `route_type` 3, 200 ou 700 (ou sem tipo reconhecido) | Uma linha de ônibus com frequência 4 parte, em média, a cada 15 minutos no seu sentido mais frequente durante o período selecionado. |
+| **[Ônibus](https://gilandrade.github.io/process_gtfs/#linhas)** | $f_r = \frac{1}{n_H} \sum_{h \in H} \max_d n_{r,d,h}$, só linhas com `route_type` 3, 200 ou 700 (ou sem tipo reconhecido) dos feeds das cidades | Uma linha de ônibus com frequência 4 parte, em média, a cada 15 minutos no seu sentido mais frequente durante o período selecionado. |
 
 
 ## Visão geral
@@ -40,6 +40,8 @@ As informações exibidas ao passar o cursor são:
 
 As camadas por modo filtram as linhas pelo `route_type` declarado no feed. A classificação segue o que o feed declara: um sistema de BRT cadastrado como ônibus comum aparece na camada Ônibus. Cada camada por modo só fica disponível nos municípios em que o feed traz aquele modo.
 
+**Ônibus metropolitanos.** As linhas intermunicipais do GTFS da ARTESP, feed estadual de São Paulo, formam uma camada à parte e ficam fora da camada Ônibus, que traz só as linhas dos feeds das cidades. A ARTESP tem dia útil de referência próprio, escolhido pela mesma regra das cidades, e as linhas são recortadas por município como as demais. A camada fica disponível nos municípios do estado de São Paulo atravessados por essas linhas.
+
 ### Definições gerais
 
 **Dia útil de referência.** Todas as camadas descrevem um único dia de serviço, e não a média do período de validade do feed. Em cada cidade, escolhe-se a terça, quarta ou quinta-feira com mais viagens ativas em toda a validade do feed; segunda e sexta ficam de fora por concentrarem serviço atípico. Somar todos os padrões de serviço do feed contaria dia útil, sábado e domingo como se fossem o mesmo dia e inflaria a oferta. A data usada em cada cidade está em [Cidades e datas de referência](https://gilandrade.github.io/process_gtfs/#cidades).
@@ -60,25 +62,30 @@ As camadas por modo filtram as linhas pelo `route_type` declarado no feed. A cla
 | Cidade | Fonte do GTFS | Modos no feed | Dia útil de referência |
 |-----------|-----------|-----------|-----------|
 | Belo Horizonte (MG) | SUMOB (PBH) | ônibus | 02/01/2024 (terça) |
+| Bragança Paulista (SP) | Cittamobi | ônibus | 28/10/2026 (quarta) |
 | Campinas (SP) | Cittamobi | ônibus | 21/07/2026 (terça) |
 | Curitiba (PR) | Cittamobi | ônibus | 02/01/2024 (terça) |
 | Fortaleza (CE) | Cittamobi | ônibus, metrô | 01/01/2026 (quinta) |
+| Franca (SP) | Cittamobi | ônibus | 03/11/2026 (terça) |
 | Franco da Rocha (SP) | Cittamobi | ônibus | 29/10/2026 (quinta) |
 | Jacareí (SP) | Cittamobi | ônibus | 03/11/2026 (terça) |
 | Juazeiro (BA) | Cittamobi | ônibus | 07/09/2026 (segunda) |
 | Juiz de Fora (MG) | Cittamobi | ônibus | 04/08/2026 (terça) |
 | Jundiaí (SP) | Cittamobi | ônibus | 14/10/2026 (quarta) |
+| Macaé (RJ) | Cittamobi | ônibus | 04/11/2026 (quarta) |
 | Maceió (AL) | Cittamobi | ônibus, bonde/VLT | 23/07/2026 (quinta) |
+| Niterói (RJ) | Cittamobi | ônibus, balsa | 04/11/2026 (quarta) |
 | Pelotas (RS) | Cittamobi | ônibus | 20/08/2026 (quinta) |
 | Porto Alegre (RS) | EPTC | ônibus | 16/09/2025 (terça) |
 | Rio de Janeiro (RJ) | SMTR (Prefeitura do Rio) | ônibus, BRT | 04/11/2026 (quarta) |
 | Salvador (BA) | Cittamobi | ônibus, metrô, balsa | 20/08/2026 (quinta) |
+| São José dos Campos (SP) | Cittamobi | ônibus | 03/11/2026 (terça) |
 | São Luís (MA) | Cittamobi | ônibus, balsa | 20/05/2025 (terça) |
 | São Paulo (SP) | SPTrans e ARTESP | ônibus, metrô, trem | 04/11/2026 (quarta) |
 | Sorocaba (SP) | Cittamobi | ônibus | 21/07/2026 (terça) |
 | Uberlândia (MG) | Cittamobi | ônibus | 19/08/2026 (quarta) |
 
-Datas conforme o processamento de 11/11/2026.
+Datas conforme o processamento de 16/12/2026.
 
 
 ## Fonte dos dados

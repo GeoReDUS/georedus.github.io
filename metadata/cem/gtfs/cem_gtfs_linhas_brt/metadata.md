@@ -40,6 +40,8 @@ As informações exibidas ao passar o cursor são:
 
 As camadas por modo filtram as linhas pelo `route_type` declarado no feed. A classificação segue o que o feed declara: um sistema de BRT cadastrado como ônibus comum aparece na camada Ônibus. Cada camada por modo só fica disponível nos municípios em que o feed traz aquele modo.
 
+**Ônibus metropolitanos.** As linhas intermunicipais do GTFS da ARTESP, feed estadual de São Paulo, formam uma camada à parte e ficam fora da camada Ônibus, que traz só as linhas dos feeds das cidades. A ARTESP tem dia útil de referência próprio, escolhido pela mesma regra das cidades, e as linhas são recortadas por município como as demais. A camada fica disponível nos municípios do estado de São Paulo atravessados por essas linhas.
+
 ### Definições gerais
 
 **Dia útil de referência.** Todas as camadas descrevem um único dia de serviço, e não a média do período de validade do feed. Em cada cidade, escolhe-se a terça, quarta ou quinta-feira com mais viagens ativas em toda a validade do feed; segunda e sexta ficam de fora por concentrarem serviço atípico. Somar todos os padrões de serviço do feed contaria dia útil, sábado e domingo como se fossem o mesmo dia e inflaria a oferta. A data usada em cada cidade está em [Cidades e datas de referência](https://gilandrade.github.io/process_gtfs/#cidades).
@@ -61,7 +63,7 @@ As camadas por modo filtram as linhas pelo `route_type` declarado no feed. A cla
 |-----------|-----------|-----------|-----------|
 | Rio de Janeiro (RJ) | SMTR (Prefeitura do Rio) | ônibus, BRT | 04/11/2026 (quarta) |
 
-Datas conforme o processamento de 11/11/2026.
+Datas conforme o processamento de 16/12/2026.
 
 
 ## Fonte dos dados
